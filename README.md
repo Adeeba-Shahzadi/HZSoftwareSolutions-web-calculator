@@ -29,7 +29,7 @@ A high-performance, precision-focused web calculator built with **React** and po
 1. **Clone the repository**
 
 ```bash
-   git clone [https://github.com/Adeeba-Shahzadi/Hzweb-calculator.git](https://github.com/Adeeba-Shahzadi/web_calculator.git)
+   git clone [https://github.com/Adeeba-Shahzadi/HzSoftwareSolutions-web-calculator.git](https://github.com/Adeeba-Shahzadi/HzSoftwareSolutions-web-calculator.git)
 ```
 
 2. **Install dependencies**
