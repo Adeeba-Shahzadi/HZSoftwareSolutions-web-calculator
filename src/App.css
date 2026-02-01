@@ -1,0 +1,137 @@
+/* Reset and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #242222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  color: #fff;
+}
+
+/* Container to keep heading and calc together */
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Heading Style */
+.web-heading {
+  text-align: center;
+  margin-bottom: 30px;
+  margin-top: 30px;
+  font-size: 250%;
+  font-weight: 50;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  letter-spacing: 0cap;
+}
+
+/* Calculator Body */
+.calculator-body {
+  width: 380px;
+  height: fit-content;
+  background-color: #000;
+  padding: 20px;
+  border-radius: 40px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Display Screen */
+.screen {
+  color: white;
+  padding: 10px 20px;
+  margin-top: 10px;
+  margin-bottom: 5px;
+  font-weight: 300;
+
+  height: 130px;
+  min-height: 130px;
+
+  display: flex;
+  text-align: right;
+  line-height: 130px;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+
+  overflow: hidden;
+}
+
+.screen span {
+  white-space: nowrap;
+  transition: font-size 0.1s ease-out;
+  line-height: 1.2;
+  padding-bottom: 10px;
+}
+
+/* Button Layout */
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* Basic Button Circle Shape */
+.btn {
+  border: none;
+  height: 75px;
+  width: 75px;
+  border-radius: 50%;
+  font-size: 1.8rem;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.1s ease;
+  user-select: none;
+}
+
+/* --- LIGHT GRAY BUTTONS (Top Row) --- */
+.btn-light-gray {
+  background-color: #a5a5a5;
+  color: black;
+}
+.btn-light-gray:active,
+.btn-light-gray.pressed {
+  background-color: #d1d1d1;
+}
+
+/* --- DARK GRAY BUTTONS (Numbers) --- */
+.btn-dark-gray {
+  background-color: #333333;
+  color: white;
+}
+.btn-dark-gray:active,
+.btn-dark-gray.pressed {
+  background-color: #737373;
+}
+
+/* --- ORANGE BUTTONS (Operations) --- */
+.btn-orange {
+  background-color: #c9541e;
+  color: white;
+}
+
+.btn-orange:active,
+.btn-orange.pressed {
+  background-color: white;
+  color: #c9541e;
+}
+
+/* Special Case: Zero Buttonn */
+.btn-zero {
+  grid-column: span 2;
+  width: 162px;
+  border-radius: 40px;
+  justify-content: flex-start;
+  padding-left: 30px;
+}
